@@ -1,0 +1,101 @@
+@media(max-width:1200px){
+  .logo{
+    margin-left: 40px;
+  }
+  .div__border{
+    margin-right: 40px;
+  }
+  .chaild__div1{
+    margin-left: 40px;
+  }
+  .chaild__div3{
+    margin-right: 40px;
+  }
+  .catalog{
+width: 900px;
+justify-content: center;
+gap: 40px;
+align-items: center;
+  }
+
+.about {
+
+align-items: center;
+justify-content: center;
+gap: 40px;
+
+}
+}
+@media(max-width:768px) {
+  .hero__h1{
+text-align: center;
+  }
+  .about {
+    flex-direction: column;
+  
+  }
+  .catalog{
+   width: 100%;
+    flex-direction: column;
+  }
+  .catalog img{
+    width: 100%;
+  }
+ .content{
+  flex-direction: column;
+ }
+}
+@media(max-width:540px){
+ 
+.menu{
+
+gap: 10px;
+display: flex;
+padding-top: 10px;
+margin-bottom: 10px;
+}
+.nav{
+  flex-direction: column;
+}
+.logo{
+  margin: 0;
+
+}
+.div__border{
+  margin: 0;
+}
+.content{
+ flex-direction: column;
+
+}
+.catalog{
+margin-top: 40px;
+}
+.fazer__div {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.chaild__div1{
+  margin-left: 80px;
+}
+.hero__more{
+  color: white;
+  border-color: white;
+}
+}
+@media(max-width:340px){
+
+  .menu{
+
+gap: 10px;
+display: flex;
+padding-top: 10px;
+margin-bottom: 10px;
+}
+.nav{
+ flex-direction: column;
+}
+
+}
+
